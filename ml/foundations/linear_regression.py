@@ -12,7 +12,6 @@ Linear regression, forward pass: y_hat = X @ w, error = MSE.
 
 complexity: O(n * m) for the forward pass, O(n) for MSE.
 '''
-
 import numpy as np
 from numpy.typing import NDArray
 
@@ -33,6 +32,8 @@ class Solution:
 
 
 sol = Solution()
+# computed and confirmed by hand: 
+# ((1-1.5)^2 + (2-2.5)^2 + (3-2)^2)/3 = (0.25 + 0.25 + 1)/3 = 1.5/3 = 0.5
 assert sol.get_error([1.0, 2.0, 3.0], [1.5, 2.5, 2.0]) == 0.5
 
 X = np.array([[1.0, 2.0], [3.0, 4.0]])
