@@ -43,6 +43,12 @@
     "two-pointer",
     "string"
   ],
+  "0141": [
+    "hash table",
+    "linked list",
+    "floyd's cycle finding algorithm",
+    "two pointers"
+  ],
   "0144": [
     "tree",
     "dfs",
