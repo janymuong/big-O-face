@@ -30,3 +30,11 @@ class Solution:
         pred = np.asarray(model_prediction, dtype=np.float64)
         truth = np.asarray(ground_truth, dtype=np.float64)
         return round(float(np.mean((pred - truth) ** 2)), 5)
+
+
+sol = Solution()
+assert sol.get_error([1.0, 2.0, 3.0], [1.5, 2.5, 2.0]) == 0.5
+
+X = np.array([[1.0, 2.0], [3.0, 4.0]])
+w = np.array([0.5, 0.25])
+print(sol.get_model_prediction(X, w))  # [1. 2.5]
