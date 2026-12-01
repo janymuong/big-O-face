@@ -13,6 +13,12 @@
     "two-pointer",
     "string-matching"
   ],
+  "0049": [
+    "array",
+    "hash table",
+    "string",
+    "sorting"
+  ],
   "0053": [
     "divide and conquer",
     "array",
