@@ -113,4 +113,4 @@ if __name__ == "__main__":
     e50 = sol.get_error(sol.get_model_prediction(X, sol.train_model(X, Y, 50, w0)), Y)
     assert e50 < e1
 
-    print("ML :)")
+    print(f"ML :)")
