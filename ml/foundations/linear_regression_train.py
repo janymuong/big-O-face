@@ -1,4 +1,4 @@
-# ml/foundations/linear_regression.py
+#!usr/bin/env python3
 '''
 Linear regression: forward pass, MSE, and the training loop.
 
@@ -20,13 +20,8 @@ Gotchas:
 - np.array(initial_weights, dtype=float) makes a float copy. An int list
   would break in-place -=, and mutating the caller's array is a bug.
 - Don't round inside the loop; round once at the end.
-- Y - pred, not pred - Y: the leading minus in the derivative already
-  accounts for the sign.
 - Keep weights 1D. A (m, 1) weight vector makes pred (n, 1), and
   pred - Y then broadcasts to (n, n), silently giving the wrong MSE.
-- The forward-pass problem wants predictions rounded to 5 decimals; training
-  needs them unrounded. This file keeps them unrounded. For the forward
-  problem on NeetCode, paste np.round(X @ weights, 5) instead.
 '''
 import numpy as np
 from numpy.typing import NDArray
