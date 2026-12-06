@@ -1,4 +1,5 @@
 '''
+PSET: https://neetcode.io/problems/multi-layer-backpropagation/question
 Backprop through a 2-layer MLP: x -> Linear(W1,b1) -> ReLU -> Linear(W2,b2) -> y_hat
 Loss: MSE = mean((y_hat - y)^2), averaged over the output dimension.
 
