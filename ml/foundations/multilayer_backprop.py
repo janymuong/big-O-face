@@ -20,9 +20,7 @@ main take-home: pattern for any linear layer z = W @ a + b:
     dW = outer(dz, a),  db = dz,  da_prev = W.T @ dz
 
 gotchas:
-- the 2/n factor: the 2 comes from the square, the 1/n from the mean. In the
-  single-neuron problem the loss was 0.5 * (...)^2, so the 2 cancelled. Here
-  it doesn't.
+- the 2/n factor: the 2 comes from the square, the 1/n from the mean.
 - the mask uses z1 > 0 (pre-activation), so a neuron exactly at 0 passes no
   gradient.
 - a dead neuron with z1 <= 0 for this input gets zero gradient on its whole row of
