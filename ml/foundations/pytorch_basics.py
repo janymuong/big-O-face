@@ -1,4 +1,3 @@
-# ml/foundations/pytorch_basics.py
 '''
 PyTorch basics: reshape, column mean, concatenate, MSE loss.
 
