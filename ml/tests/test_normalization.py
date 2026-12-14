@@ -1,4 +1,4 @@
-# ml/tests/test_normalization.py
+# tests for laywr normalization implementation 
 import numpy as np
 import pytest
 import torch
