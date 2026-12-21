@@ -67,3 +67,4 @@ Normalize each feature across the batch (axis 0). Training uses batch stats
 and updates running mean/var with momentum; inference uses the running stats.
 Running var uses population variance here, unlike PyTorch. see
 `model/batch_normalization.py`.
+
