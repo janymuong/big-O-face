@@ -68,3 +68,7 @@ and updates running mean/var with momentum; inference uses the running stats.
 Running var uses population variance here, unlike PyTorch. see
 `model/batch_normalization.py`.
 
+### RMS normalization
+`x / sqrt(mean(x^2) + eps) * gamma`. LayerNorm without mean-centering or
+beta: cheaper, and used in Llama and Mistral. Uses mean of squares, not
+variance. See `model/rms_normalization.py`.
